@@ -1,0 +1,43 @@
+:root{
+  /* CSS HSL */
+  --gamboge: hsla(40, 98%, 47%, 1);
+  --tangerine: hsla(33, 96%, 48%, 1);
+  --cinnabar: hsla(13, 68%, 54%, 1);
+  --space-cadet: hsla(227, 47%, 24%, 1);
+  --caput-mortuum: hsla(7, 57%, 22%, 1);
+  --gamboge-tenue: rgb(230, 169, 49);
+}
+.logo{
+  height: 70px;
+}
+.master-nav{
+  height: 50vh;
+  position: relative;
+}
+.navigation{
+  height: 50px;
+  width: 100%;
+  z-index: 1000;
+  background-image: linear-gradient(to right, transparent, #c0c0c0, transparent);
+  position: absolute;
+  top: 30px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1.5em;
+  animation: nave 1s;
+}
+.navigation-bar-link{
+  color: #fff;
+}
+
+@keyframes nave{
+  0%{
+    transform: translateY(25px);
+    opacity: 0;
+  }
+  100%{
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}

@@ -1,0 +1,44 @@
+.opaque{
+  background-color: var(--space-cadet);
+  height: 50vh;
+  opacity: .7;
+}
+
+.background{
+  position: absolute;
+  height: 100%;
+  width: 100%;
+  top: 0;
+  z-index: -1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+.landing-back{
+  background: url(../imagens/25060.jpg);
+  background-size: cover;
+  background-position: center;
+}
+.produto-back{
+  background: url(../imagens/12643932_5031659.jpg);
+  background-size: cover;
+  background-position: center;
+}
+
+.page-title{
+  position: absolute;
+  top: 200px;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: .75em;
+}
+h1{
+  color: #fff;
+  font-family: sans-serif;
+}
+span{
+  color: var(--cinnabar);
+}

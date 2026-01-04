@@ -1,0 +1,99 @@
+
+:root{
+  /* CSS HSL */
+  --gamboge: hsla(40, 98%, 47%, 1);
+  --tangerine: hsla(33, 96%, 48%, 1);
+  --cinnabar: hsla(13, 68%, 54%, 1);
+  --space-cadet: hsla(227, 47%, 24%, 1);
+  --caput-mortuum: hsla(7, 57%, 22%, 1);
+  --gamboge-tenue: rgb(230, 169, 49);
+}
+
+.header{
+  height: 100vh;
+}
+
+
+
+.web-connection{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2em;
+}
+
+.circle{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border: 2px solid var(--space-cadet);
+  border-radius: 50%;
+  background: url(../imagens/120172.jpg);
+  background-position: center;
+  background-size: cover;
+}
+.circle::after{
+  background: url(../imagens/4335.jpg);
+  background-position: center;
+  background-size: cover;
+  content: "";
+  position: absolute;
+  top: -20px;
+  left: -100px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid var(--space-cadet);
+}
+.circle::before{
+  background: url(../imagens/24738.jpg);
+  background-position: center;
+  background-size: cover;
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  right: -100px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid var(--space-cadet);
+}
+
+.circle2{
+  position: relative;
+  width: 200px;
+  height: 200px;
+  border: 2px solid var(--space-cadet);
+  border-radius: 50%;
+  background: url(../imagens/4066.jpg);
+  background-position: center;
+  background-size: cover;
+}
+.circle2::after{
+  background: url(../imagens/1142.jpg);
+  background-position: center;
+  background-size: cover;
+  content: "";
+  position: absolute;
+  top: -20px;
+  right: -100px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid var(--space-cadet);
+}
+.circle2::before{
+  background: url(../imagens/2149116507.jpg);
+  background-position: center;
+  background-size: cover;
+  content: "";
+  position: absolute;
+  bottom: -20px;
+  left: -100px;
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  border: 2px solid var(--space-cadet);
+}
+.line{
+}
