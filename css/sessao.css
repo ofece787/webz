@@ -66,8 +66,19 @@
     align-items: center;
     color: #1b1b1b;
     box-shadow: #a3a3a3 0px 0px 10px;
+    animation: boxes .5s;
   }
-  
+  @keyframes boxes{
+    0%{
+      transform: translateY(20px);
+      
+    }
+    100%{
+      transform: translateY(0px);
+      
+    }
+  }
+
   .produto h2{
     color: #1b1b1b;
   }
