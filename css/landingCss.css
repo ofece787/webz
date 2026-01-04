@@ -16,6 +16,7 @@
 
 
 .web-connection{
+  position: relative;
   display: flex;
   justify-content: center;
   align-items: center;
@@ -95,5 +96,56 @@
   border-radius: 50%;
   border: 2px solid var(--space-cadet);
 }
-.line{
+.square{
+  position: absolute;
+  max-width: 200px;
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 1em 2em;
+}
+.square1{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  bottom: 10px;
+  left: 30%;
+}
+.square2{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  top: 10px;
+  right: 35%;
+}.square3{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  bottom: 80px;
+  right: 30%;
+}.square4{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  top: 100px;
+  left: 35%;
+}.square5{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  top: 5px;
+  right: 35%;
+}.square6{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  bottom: 10px;
+  right: 35%;
+}.square7{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  top: 80px;
+  left: 35%;
+}.square8{
+  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+  border-radius: 20px;
+  top: 200px;
+  left: 25%;
 }
