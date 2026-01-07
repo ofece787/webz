@@ -34,6 +34,7 @@
   align-items: center;
   justify-content: center;
   gap: .75em;
+  padding: 1em;
 }
 h1{
   color: #fff;
@@ -41,4 +42,7 @@ h1{
 }
 span{
   color: var(--cinnabar);
+}
+.page-title p{
+  text-align: center;
 }

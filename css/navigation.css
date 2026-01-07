@@ -29,6 +29,7 @@
 }
 .navigation-bar-link{
   color: #fff;
+  padding: 1em;
 }
 
 @keyframes nave{
