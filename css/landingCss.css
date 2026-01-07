@@ -13,137 +13,259 @@
   height: 100vh;
 }
 
-.web-connection{
-  position: relative;
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  padding: 2em;
+@media (max-width: 700px) {
+  .web-connection{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+  }
+  
+  .circle{
+    position: relative;
+    width: 170px;
+    height: 170px;
+    border: 2px solid var(--space-cadet);
+    border-radius: 50%;
+    background: url(../imagens/120172.jpg);
+    background-position: center;
+    background-size: cover;
+  }
+  .circle::after{
+    background: url(../imagens/4335.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -80px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  .circle::before{
+    background: url(../imagens/24738.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    right: -80px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  
+  .circle2{
+    position: relative;
+    width: 170px;
+    height: 170px;
+    border: 2px solid var(--space-cadet);
+    border-radius: 50%;
+    background: url(../imagens/4066.jpg);
+    background-position: center;
+    background-size: cover;
+  }
+  .circle2::after{
+    background: url(../imagens/1142.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    top: -20px;
+    right: -80px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  .circle2::before{
+    background: url(../imagens/2149116507.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: -80px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  .square{
+    position: absolute;
+    max-width: 200px;
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: .5em 1em;
+  }
+  .square1{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    bottom: 10px;
+    left: 35%;
+  }
+  .square2{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    top: 5px;
+    right: 5%;
+  }.square3{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    bottom: 80px;
+    left: 5%;
+  }.square4{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    top: 100px;
+    left: 5%;
+  }.square5{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    top: -10px;
+    right: 30%;
+  }.square6{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    bottom: 10px;
+    right: 5%;
+  }
+
+}
+@media (min-width: 700px) {
+  
+  .web-connection{
+    position: relative;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2em;
+  }
+  
+  .circle{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px solid var(--space-cadet);
+    border-radius: 50%;
+    background: url(../imagens/120172.jpg);
+    background-position: center;
+    background-size: cover;
+  }
+  .circle::after{
+    background: url(../imagens/4335.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    top: -20px;
+    left: -100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  .circle::before{
+    background: url(../imagens/24738.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    right: -100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  
+  .circle2{
+    position: relative;
+    width: 200px;
+    height: 200px;
+    border: 2px solid var(--space-cadet);
+    border-radius: 50%;
+    background: url(../imagens/4066.jpg);
+    background-position: center;
+    background-size: cover;
+  }
+  .circle2::after{
+    background: url(../imagens/1142.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    top: -20px;
+    right: -100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  .circle2::before{
+    background: url(../imagens/2149116507.jpg);
+    background-position: center;
+    background-size: cover;
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    left: -100px;
+    width: 100px;
+    height: 100px;
+    border-radius: 50%;
+    border: 2px solid var(--space-cadet);
+  }
+  .square{
+    position: absolute;
+    max-width: 200px;
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 1em 2em;
+  }
+  .square1{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    bottom: 10px;
+    left: 35%;
+  }
+  .square2{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    top: 10px;
+    right: 35%;
+  }.square3{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    bottom: 80px;
+    right: 25%;
+  }.square4{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    top: 100px;
+    left: 30%;
+  }.square5{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    top: -10px;
+    right: 30%;
+  }.square6{
+    background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
+    border-radius: 20px;
+    bottom: 10px;
+    right: 35%;
+  }
+  
 }
 
-.circle{
-  position: relative;
-  width: 200px;
-  height: 200px;
-  border: 2px solid var(--space-cadet);
-  border-radius: 50%;
-  background: url(../imagens/120172.jpg);
-  background-position: center;
-  background-size: cover;
-}
-.circle::after{
-  background: url(../imagens/4335.jpg);
-  background-position: center;
-  background-size: cover;
-  content: "";
-  position: absolute;
-  top: -20px;
-  left: -100px;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  border: 2px solid var(--space-cadet);
-}
-.circle::before{
-  background: url(../imagens/24738.jpg);
-  background-position: center;
-  background-size: cover;
-  content: "";
-  position: absolute;
-  bottom: -20px;
-  right: -100px;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  border: 2px solid var(--space-cadet);
-}
-
-.circle2{
-  position: relative;
-  width: 200px;
-  height: 200px;
-  border: 2px solid var(--space-cadet);
-  border-radius: 50%;
-  background: url(../imagens/4066.jpg);
-  background-position: center;
-  background-size: cover;
-}
-.circle2::after{
-  background: url(../imagens/1142.jpg);
-  background-position: center;
-  background-size: cover;
-  content: "";
-  position: absolute;
-  top: -20px;
-  right: -100px;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  border: 2px solid var(--space-cadet);
-}
-.circle2::before{
-  background: url(../imagens/2149116507.jpg);
-  background-position: center;
-  background-size: cover;
-  content: "";
-  position: absolute;
-  bottom: -20px;
-  left: -100px;
-  width: 100px;
-  height: 100px;
-  border-radius: 50%;
-  border: 2px solid var(--space-cadet);
-}
-.square{
-  position: absolute;
-  max-width: 200px;
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  text-align: center;
-  padding: 1em 2em;
-}
-.square1{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  bottom: 10px;
-  left: 35%;
-}
-.square2{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  top: 10px;
-  right: 35%;
-}.square3{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  bottom: 80px;
-  right: 25%;
-}.square4{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  top: 100px;
-  left: 30%;
-}.square5{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  top: -10px;
-  right: 30%;
-}.square6{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  bottom: 10px;
-  right: 35%;
-}.square7{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  top: 70px;
-  left: 32%;
-}.square8{
-  background-image: linear-gradient(to right, var(--space-cadet), var(--cinnabar));
-  border-radius: 20px;
-  top: 200px;
-  left: 25%;
-}
