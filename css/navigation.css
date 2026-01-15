@@ -30,6 +30,11 @@
 .navigation-bar-link{
   color: #fff;
   padding: 1em;
+  transition: .2s;
+}
+.navigation-bar-link:hover{
+  background-color: #fff;
+  color: var(--space-cadet);
 }
 
 @keyframes nave{

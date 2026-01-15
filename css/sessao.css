@@ -1,3 +1,16 @@
+
+:root{
+  /* CSS HSL */
+  --cinnabar: hsla(13, 68%, 54%, 1);
+  --space-cadet: hsla(227, 47%, 24%, 1);
+  --caput-mortuum: hsla(7, 57%, 22%, 1);
+  --main-gray: hsl(0, 0%, 75%);
+  --space-black: hsl(0, 0%, 11%);
+  --space-blue: hsl(229, 68%, 54%);
+  --space-blue-light: hsl(229, 86%, 67%);
+
+}
+
 @media(max-width: 700px){
   main{
     padding-top: 1em;
@@ -12,9 +25,9 @@
     gap: 10px;
   }
   .produto{
-    background-color: #e9e7e7;
+    background-color: var(--space-blue-light);
     width: 20em;
-    height: 30em;
+    height: 22em;
     padding: 2em;
     border-radius: 10px;
     display: flex;
@@ -25,10 +38,10 @@
   }
   
   .produto h2{
-    color: #1b1b1b;
+    color: #fff;
   }
   .produto p{
-    color: #1b1b1b;
+    color: #fff;
     font-weight: bold;
   }
   .caixa-de-features{
@@ -40,10 +53,10 @@
     display: flex;
     flex-direction: column;
     gap: .25em;
-    color: #1b1b1b;
+    color: #fff;
   }
   ul li{
-    color: #1b1b1b;
+    color: #fff;
   }
 }
 @media(min-width: 700px){
@@ -60,9 +73,9 @@
     gap: 1.25em;
   }
   .produto{
-    background-color: #e9e7e7;
+    background-color: var(--space-blue-light);
     width: 20em;
-    height: 25em;
+    height: 22em;
     padding: 3em 2em;
     border-radius: 10px;
     display: flex;
@@ -85,10 +98,10 @@
   }
 
   .produto h2{
-    color: #1b1b1b;
+    color: #fff;
   }
   .produto p{
-    color: #1b1b1b;
+    color: #fff;
     font-weight: bold;
   }
   .caixa-de-features{
@@ -100,10 +113,10 @@
     display: flex;
     flex-direction: column;
     gap: .50em;
-    color: #1b1b1b;
+    color: #fff;
     list-style: disc;
   }
   ul li{
-    color: #1b1b1b;
+    color: #fff;
   }
 }
