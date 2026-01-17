@@ -24,6 +24,11 @@
   background-size: cover;
   background-position: center;
 }
+.termos-back{
+  background: url(../imagens/4335.jpg);
+  background-size: cover;
+  background-position: center;
+}
 
 .page-title{
   position: absolute;
