@@ -36,6 +36,10 @@
   background-color: #fff;
   color: var(--space-cadet);
 }
+.active{
+  background-color: #fff;
+  color: var(--space-cadet);
+}
 
 @keyframes nave{
   0%{

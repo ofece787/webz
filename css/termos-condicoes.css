@@ -1,0 +1,30 @@
+:root{
+  /* CSS HSL */
+  --cinnabar: hsla(13, 68%, 54%, 1);
+  --space-cadet: hsla(227, 47%, 24%, 1);
+  --main-gray: hsl(0, 0%, 75%);
+  --space-black: hsl(0, 0%, 11%);
+  --space-blue: hsl(229, 68%, 54%);
+  --space-blue-light: hsl(229, 86%, 67%);
+
+}
+
+main{
+  padding-left: 10em;
+  padding-right: 10em;
+  padding-top: 1em;
+  padding-bottom: 1em;
+}
+.body-description{
+  background-color: var(--space-blue-light);
+  padding: 2em;
+  border-radius: 1.25em;
+  display: flex;
+  flex-direction: column;
+  gap: 2em;
+}
+.description{
+  display: flex;
+  flex-direction: column;
+  gap: 1em;
+}
